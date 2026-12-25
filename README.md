@@ -1,16 +1,24 @@
-## Hi there 👋
+# Good morning, I'm AmberAntenna44 📚
 
-<!--
-**AmberAntenna44/AmberAntenna44** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack engineer. Ship small, ship often.
 
-Here are some ideas to get you started:
+> Hey folks, I'm a freelance developer. Collecting side projects. Working mostly in Go. Conversational Lithuanian. 🔧 🍵
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** `R` · `Lua` · `C#` · `Python & PyTorch` · `Python & Flask` · `Ruby`
+
+### Things I'm into
+
+- debugging
+- databases
+- type systems
+
+### Off-screen
+
+- Loves martial arts
+- Usually outside when the weather cooperates
+
+### Currently
+
+- 🔨 Building a bot for personal use
+- 📚 Learning Ruby and Elixir
+- 🧪 Exploring automation
